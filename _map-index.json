@@ -1,0 +1,50 @@
+﻿[
+    {
+        "id":  "2f8fecf9-018a-4281-8e64-36853d468c6b",
+        "commonName":  "Broadhead Skink",
+        "scientificName":  "Plestiodon laticeps",
+        "group":  "Skinks",
+        "inMap":  "broadhead-skink-in.html",
+        "usMap":  "plestiodon-laticeps-us.html"
+    },
+    {
+        "id":  "c55faf73-868d-4bca-a796-20cc412754fb",
+        "commonName":  "Five-lined Skink",
+        "scientificName":  "Plestiodon fasciatus",
+        "group":  "Skinks",
+        "inMap":  "five-lined-skink-in.html",
+        "usMap":  "plestiodon-fasciatus-us.html"
+    },
+    {
+        "id":  "9e3cd22a-8ca8-4223-b737-2f8fa8f0b4cc",
+        "commonName":  "Ground Skink",
+        "scientificName":  "Scincella lateralis",
+        "group":  "Skinks",
+        "inMap":  "ground-skink-in.html",
+        "usMap":  "scincella-lateralis-us.html"
+    },
+    {
+        "id":  "1e28e5c5-6e3e-46d4-b930-b41627df7558",
+        "commonName":  "Northern fence lizard",
+        "scientificName":  "Sceloporus undulatus",
+        "group":  "Fence Lizard",
+        "inMap":  "northern-fence-lizard-in.html",
+        "usMap":  "sceloporus-undulatus-us.html"
+    },
+    {
+        "id":  "06eaac34-156a-48af-87e6-bd1a09348665",
+        "commonName":  "Six-lined Racerunner",
+        "scientificName":  "Aspidoscelis sexlineata",
+        "group":  "Racerunner",
+        "inMap":  "six-lined-racerunner-in.html",
+        "usMap":  "aspidoscelis-sexlineata-us.html"
+    },
+    {
+        "id":  "bbfa2406-b9b1-4bf2-8088-8b9a1e48d85f",
+        "commonName":  "Western Slender Glass Lizard",
+        "scientificName":  "Ophisaurus attenuatus",
+        "group":  "Glass Lizards",
+        "inMap":  "western-slender-glass-lizard-in.html",
+        "usMap":  "ophisaurus-attenuatus-us.html"
+    }
+]
